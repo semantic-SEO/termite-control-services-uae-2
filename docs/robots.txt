@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/termite-control-services-uae-2/sitemap.xml
